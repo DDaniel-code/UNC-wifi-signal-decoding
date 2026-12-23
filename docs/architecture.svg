@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 691" width="1280" height="691" font-family="'Inter Tight','Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Wi-Fi Signal Decoding: system architecture</title><desc id="d">The 24-bit L-SIG header of a Wi-Fi packet, read directly from 5 MHz I/Q samples by a neural network.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.4L9 5L1 8.6z" fill="#34454e"/></marker><marker id="aw" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.4L9 5L1 8.6z" fill="#c9541f"/></marker></defs>
+<rect x="0.5" y="0.5" width="1279" height="690" rx="16" fill="#eef2f4" stroke="#cfd9dd"/>
+<text x="36" y="48" font-size="12.5" font-weight="600" letter-spacing="2.2" fill="#c9541f">SYSTEM ARCHITECTURE</text>
+<text x="36" y="82" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#10171b">Wi-Fi Signal Decoding</text>
+<text x="371.835" y="82" font-size="15.5" fill="#5b6b73">The 24-bit L-SIG header of a Wi-Fi packet, read directly from 5 MHz I/Q samples by a neural network.</text>
+<line x1="36" y1="96" x2="1244" y2="96" stroke="#10171b" stroke-width="1.4"/>
+<rect x="36.0" y="120" width="264.5" height="473.0" rx="10" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="50.0" y="149" font-size="12.5" letter-spacing="1.6"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">01</tspan><tspan dx="9" font-weight="700" fill="#10171b">DATA</tspan></text>
+<line x1="50.0" y1="161" x2="286.5" y2="161" stroke="#cfd9dd"/>
+<rect x="350.5" y="120" width="264.5" height="473.0" rx="10" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="364.5" y="149" font-size="12.5" letter-spacing="1.6"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">02</tspan><tspan dx="9" font-weight="700" fill="#10171b">SIGNAL PROCESSING</tspan></text>
+<line x1="364.5" y1="161" x2="601.0" y2="161" stroke="#cfd9dd"/>
+<rect x="665.0" y="120" width="264.5" height="473.0" rx="10" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="679.0" y="149" font-size="12.5" letter-spacing="1.6"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">03</tspan><tspan dx="9" font-weight="700" fill="#10171b">MODELS</tspan></text>
+<line x1="679.0" y1="161" x2="915.5" y2="161" stroke="#cfd9dd"/>
+<rect x="979.5" y="120" width="264.5" height="473.0" rx="10" fill="#f8fafb" stroke="#cfd9dd"/>
+<text x="993.5" y="149" font-size="12.5" letter-spacing="1.6"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-weight="600" fill="#c9541f">04</tspan><tspan dx="9" font-weight="700" fill="#10171b">OUTPUT</tspan></text>
+<line x1="993.5" y1="161" x2="1230.0" y2="161" stroke="#cfd9dd"/>
+<path d="M168.2 369.5 L168.2 389.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M286.5 439.0 L318.5 439.0 Q325.5 439.0 325.5 432.0 L325.5 396.0 Q325.5 389.0 332.5 389.0 L364.5 389.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M482.8 339.5 L482.8 319.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M482.8 438.5 L482.8 458.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M601.0 270.0 L627.0 270.0 Q634.0 270.0 634.0 263.0 L634.0 227.0 Q634.0 220.0 641.0 220.0 L679.0 220.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M601.0 270.0 L627.0 270.0 Q634.0 270.0 634.0 277.0 L634.0 313.0 Q634.0 320.0 641.0 320.0 L679.0 320.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M601.0 498.5 L639.0 498.5 Q646.0 498.5 646.0 491.5 L646.0 427.0 Q646.0 420.0 653.0 420.0 L679.0 420.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M601.0 498.5 L639.0 498.5 Q646.0 498.5 646.0 505.5 L646.0 522.5 Q646.0 529.5 653.0 529.5 L679.0 529.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-dasharray="6 5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M915.5 220.0 L947.5 220.0 Q954.5 220.0 954.5 227.0 L954.5 322.5 Q954.5 329.5 961.5 329.5 L993.5 329.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M915.5 320.0 L949.8 320.0 Q954.5 320.0 954.5 324.8 L954.5 324.8 Q954.5 329.5 959.2 329.5 L993.5 329.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M915.5 420.0 L947.5 420.0 Q954.5 420.0 954.5 413.0 L954.5 336.5 Q954.5 329.5 961.5 329.5 L993.5 329.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M915.5 529.5 L947.5 529.5 Q954.5 529.5 954.5 522.5 L954.5 336.5 Q954.5 329.5 961.5 329.5 L993.5 329.5" fill="none" stroke="#34454e" stroke-width="1.6" stroke-dasharray="6 5" stroke-linejoin="round" marker-end="url(#ar)"/>
+<path d="M1111.8 379.0 L1111.8 399.0" fill="none" stroke="#34454e" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#ar)"/>
+<rect x="50.0" y="270.5" width="236.5" height="99.0" rx="7" fill="#e3eaed" stroke="#9fb0b8" stroke-width="1.2"/>
+<rect x="59.0" y="281.5" width="3.5" height="77.0" rx="1.75" fill="#7d929c"/>
+<text x="73.0" y="305.5" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">I/Q packets</text>
+<text x="73.0" y="329.5" font-size="14.5" fill="#5b6b73">complex64 captures with</text>
+<text x="73.0" y="348.5" font-size="14.5" fill="#5b6b73">header labels</text>
+<rect x="50.0" y="389.5" width="236.5" height="99.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="59.0" y="400.5" width="3.5" height="77.0" rx="1.75" fill="#4d6672"/>
+<text x="73.0" y="424.5" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Non-HT filter + split</text>
+<text x="73.0" y="448.5" font-size="14.5" fill="#5b6b73">61,104 train, 10,784</text>
+<text x="73.0" y="467.5" font-size="14.5" fill="#5b6b73">validation, 7,359 test</text>
+<rect x="364.5" y="220.5" width="236.5" height="99.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="373.5" y="231.5" width="3.5" height="77.0" rx="1.75" fill="#4d6672"/>
+<text x="387.5" y="255.5" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Per-symbol FFT</text>
+<text x="387.5" y="279.5" font-size="14.5" fill="#5b6b73">12 symbols × 64 points, 2 ×</text>
+<text x="387.5" y="298.5" font-size="14.5" fill="#5b6b73">12 × 64</text>
+<rect x="364.5" y="339.5" width="236.5" height="99.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="373.5" y="350.5" width="3.5" height="77.0" rx="1.75" fill="#4d6672"/>
+<text x="387.5" y="374.5" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Augment + normalize</text>
+<text x="387.5" y="398.5" font-size="14.5" fill="#5b6b73">random phase in training; zero</text>
+<text x="387.5" y="417.5" font-size="14.5" fill="#5b6b73">mean, unit variance</text>
+<rect x="364.5" y="458.5" width="236.5" height="80.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="373.5" y="469.5" width="3.5" height="58.0" rx="1.75" fill="#4d6672"/>
+<text x="387.5" y="493.5" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Raw I/Q path</text>
+<text x="387.5" y="517.5" font-size="14.5" fill="#5b6b73">no FFT, 2 × 768</text>
+<rect x="679.0" y="180.0" width="236.5" height="80.0" rx="7" fill="#10171b" stroke="#10171b" stroke-width="1.2"/>
+<rect x="688.0" y="191.0" width="3.5" height="58.0" rx="1.75" fill="#c9541f"/>
+<text x="702.0" y="215.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#ffffff">2D residual CNN</text>
+<text x="702.0" y="239.0" font-size="14.5" fill="#b7c5cb">6 blocks, 16 channels</text>
+<rect x="679.0" y="280.0" width="236.5" height="80.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="688.0" y="291.0" width="3.5" height="58.0" rx="1.75" fill="#4d6672"/>
+<text x="702.0" y="315.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Attention CNN</text>
+<text x="702.0" y="339.0" font-size="14.5" fill="#5b6b73">squeeze-and-excitation</text>
+<rect x="679.0" y="380.0" width="236.5" height="80.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="688.0" y="391.0" width="3.5" height="58.0" rx="1.75" fill="#4d6672"/>
+<text x="702.0" y="415.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">1D residual CNN</text>
+<text x="702.0" y="439.0" font-size="14.5" fill="#5b6b73">time-domain ablation</text>
+<rect x="679.0" y="480.0" width="236.5" height="99.0" rx="7" fill="#f8fafb" stroke="#8fa1aa" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="688.0" y="491.0" width="3.5" height="77.0" rx="1.75" fill="#aebcc3"/>
+<text x="702.0" y="515.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#3b4a52">Masked autoencoder</text>
+<text x="702.0" y="539.0" font-size="14.5" fill="#5b6b73">48 patches, half masked,</text>
+<text x="702.0" y="558.0" font-size="14.5" fill="#5b6b73">Transformer</text>
+<rect x="824.9" y="471.0" width="82.6" height="18" rx="9" fill="#6c7f88"/>
+<text x="866.2" y="483.6" font-size="10.5" font-weight="700" letter-spacing="0.8" text-anchor="middle" fill="#fff">ARCHIVED</text>
+<rect x="993.5" y="280.0" width="236.5" height="99.0" rx="7" fill="#ffffff" stroke="#aebcc3" stroke-width="1.2"/>
+<rect x="1002.5" y="291.0" width="3.5" height="77.0" rx="1.75" fill="#4d6672"/>
+<text x="1016.5" y="315.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">24-bit header head</text>
+<text x="1016.5" y="339.0" font-size="14.5" fill="#5b6b73">one sigmoid per bit, weighted</text>
+<text x="1016.5" y="358.0" font-size="14.5" fill="#5b6b73">BCE</text>
+<rect x="993.5" y="399.0" width="236.5" height="80.0" rx="7" fill="#fff6f0" stroke="#e2a988" stroke-width="1.2"/>
+<rect x="1002.5" y="410.0" width="3.5" height="58.0" rx="1.75" fill="#c9541f"/>
+<text x="1016.5" y="434.0" font-size="19" font-weight="650" letter-spacing="-0.2" fill="#10171b">Metrics</text>
+<text x="1016.5" y="458.0" font-size="14.5" fill="#7a5a49">bit accuracy, exact match</text>
+<line x1="36" y1="611" x2="1244" y2="611" stroke="#cfd9dd"/>
+<text x="36" y="647" font-size="15"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#10171b">24</tspan><tspan dx="8" fill="#5b6b73">header bits per packet</tspan></text>
+<text x="253.18479999999997" y="647" font-size="15"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#10171b">79,247</tspan><tspan dx="8" fill="#5b6b73">packets across the three splits</tspan></text>
+<text x="572.5792" y="647" font-size="15"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="19" font-weight="600" fill="#10171b">5 MHz</tspan><tspan dx="8" fill="#5b6b73">capture bandwidth</tspan></text>
+<text x="1121.4" y="646" font-size="13.5" fill="#5b6b73">archived experiment</text>
+<path d="M1081.4 641.5 h30" stroke="#34454e" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+<text x="913.9" y="646" font-size="13.5" fill="#5b6b73">maintained experiments</text>
+<path d="M873.9 641.5 h30" stroke="#34454e" stroke-width="1.6" marker-end="url(#ar)"/>
+</svg>

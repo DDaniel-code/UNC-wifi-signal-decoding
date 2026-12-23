@@ -25,6 +25,14 @@ The models predict the 24 L-SIG bits for Non-HT packets. Evaluation uses per-bit
 | Depth and augmentation ablations | Per-symbol FFT | Controlled baseline variants |
 | MAE / CrossMAE | Raw and cross-modal I/Q | Masked-autoencoder variants |
 
+## System architecture
+
+![System architecture: I/Q packets, signal processing, four models and a 24-bit header head](docs/architecture.svg)
+
+Packets are filtered to non-HT frames, split and normalized; a random phase rotation is applied in training only. The
+maintained experiments (solid) send a per-symbol FFT to the 2D CNNs or raw I/Q to a 1D CNN, and every model ends in the
+same 24-bit head. The masked-autoencoder path (dashed) is kept under `archived_experiments/`.
+
 ## Recorded results
 
 The historical CrossMAE evaluation logs report the following held-out test results on 7,359 Non-HT packets:

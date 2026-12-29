@@ -4,6 +4,8 @@ Deep-learning experiments for decoding the 24-bit IEEE 802.11 L-SIG header direc
 
 The repository compares frequency-domain residual CNNs, channel attention, a time-domain ablation, and masked-autoencoder experiments. It was developed as a UNC Data Science Practicum project.
 
+![Wi-Fi signal decoding on one page: I/Q packets are filtered, split and normalized; a per-symbol FFT view and a raw view feed four models; one head predicts the 24 header bits](docs/overview.svg)
+
 ## Why this matters
 
 Commodity low-bandwidth receivers do not observe the full Wi-Fi channel. Recovering control information from their partial waveform measurements is therefore both a signal-processing problem and a structured multi-label prediction problem.
@@ -26,6 +28,8 @@ The models predict the 24 L-SIG bits for Non-HT packets. Evaluation uses per-bit
 | MAE / CrossMAE | Raw and cross-modal I/Q | Masked-autoencoder variants |
 
 ## System architecture
+
+The drawing at the top is the short version; this one shows every part.
 
 ![System architecture: I/Q packets, signal processing, four models and a 24-bit header head](docs/architecture.svg)
 

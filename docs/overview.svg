@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 552" width="1000" height="552" font-family="'Inter Tight','Helvetica Neue',Helvetica,Arial,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-labelledby="t d"><title id="t">Wi-Fi Signal Decoding: system overview</title><desc id="d">The 24-bit L-SIG header of a Wi-Fi packet, read directly from 5 MHz I/Q samples by a neural network.</desc><defs><marker id="tip" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="8.5" markerHeight="8.5" orient="auto"><path d="M1 1.2L9 5L1 8.8z" fill="#26343b"/></marker></defs><rect x="0.5" y="0.5" width="999" height="551" rx="14" fill="#fdfdfb" stroke="#d5dcdf"/>
+<text x="30" y="46" font-size="25" font-weight="700" letter-spacing="-0.5" fill="#10171b">Wi-Fi Signal Decoding</text>
+<text x="313" y="45" font-size="14" fill="#5b6b73">The 24-bit L-SIG header of a Wi-Fi packet, read directly from 5 MHz I/Q samples by a neural network.</text>
+<rect x="24" y="84" width="202" height="406" rx="14" fill="#eef4fb" stroke="#2a6db0" stroke-width="2"/>
+<text x="40" y="109" font-size="15" font-weight="700" fill="#2a6db0">Data</text>
+<rect x="250" y="84" width="490" height="406" rx="14" fill="#fdf2ea" stroke="#c9541f" stroke-width="2"/>
+<text x="266" y="109" font-size="15" font-weight="700" fill="#c9541f">Two views, four models</text>
+<rect x="764" y="84" width="212" height="406" rx="14" fill="#ecf6f0" stroke="#2b8760" stroke-width="2"/>
+<text x="780" y="109" font-size="15" font-weight="700" fill="#2b8760">Output</text>
+<path d="M125.0 200.0 L125.0 248.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M125.0 302.0 L125.0 353.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M209.2 380.0 L286.2 380.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M209.2 380.0 L229.0 380.0 Q238.0 380.0 238.0 371.0 L238.0 199.0 Q238.0 190.0 247.0 190.0 L268.9 190.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M431.1 190.0 L453.0 190.0 Q462.0 190.0 462.0 181.0 L462.0 149.0 Q462.0 140.0 471.0 140.0 L513.7 140.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M431.1 190.0 L453.0 190.0 Q462.0 190.0 462.0 199.0 L462.0 226.0 Q462.0 235.0 471.0 235.0 L507.4 235.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M413.8 380.0 L453.0 380.0 Q462.0 380.0 462.0 371.0 L462.0 344.0 Q462.0 335.0 471.0 335.0 L512.6 335.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M413.8 380.0 L453.0 380.0 Q462.0 380.0 462.0 389.0 L462.0 421.0 Q462.0 430.0 471.0 430.0 L499.5 430.0" fill="none" stroke="#26343b" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#tip)"/>
+<path d="M686.3 140.0 L743.0 140.0 Q752.0 140.0 752.0 149.0 L752.0 226.0 Q752.0 235.0 761.0 235.0 L801.0 235.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M692.6 235.0 L801.0 235.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M687.4 335.0 L743.0 335.0 Q752.0 335.0 752.0 326.0 L752.0 244.0 Q752.0 235.0 761.0 235.0 L801.0 235.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M700.5 430.0 L743.0 430.0 Q752.0 430.0 752.0 421.0 L752.0 244.0 Q752.0 235.0 761.0 235.0 L801.0 235.0" fill="none" stroke="#26343b" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#tip)"/>
+<path d="M870.0 262.0 L870.0 353.0" fill="none" stroke="#26343b" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M50.0 139.0V191.0A75.0 9 0 0 0 200.0 191.0V139.0" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/><ellipse cx="125" cy="139.0" rx="75.0" ry="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="125" y="167" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">I/Q packets</text>
+<text x="125" y="185" text-anchor="middle" font-size="12.5" fill="#44545c">5 MHz captures</text>
+<rect x="51.687500000000014" y="248.0" width="146.62499999999997" height="54" rx="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="125" y="272" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Filter + split</text>
+<text x="125" y="290" text-anchor="middle" font-size="12.5" fill="#44545c">train, validation, test</text>
+<rect x="40.812500000000014" y="353.0" width="168.37499999999997" height="54" rx="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="125" y="377" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Normalize</text>
+<text x="125" y="395" text-anchor="middle" font-size="12.5" fill="#44545c">random phase in training</text>
+<rect x="268.9375" y="163.0" width="162.12499999999997" height="54" rx="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="350" y="187" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Per-symbol FFT</text>
+<text x="350" y="205" text-anchor="middle" font-size="12.5" fill="#44545c">12 symbols × 64 points</text>
+<rect x="286.175" y="353.0" width="127.65" height="54" rx="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="350" y="377" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Raw I/Q path</text>
+<text x="350" y="395" text-anchor="middle" font-size="12.5" fill="#44545c">no FFT</text>
+<ellipse cx="600" cy="140" rx="86.275" ry="31.0" fill="#fbdcd4" stroke="#10171b" stroke-width="1.5"/>
+<text x="600" y="137" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">2D residual CNN</text>
+<text x="600" y="155" text-anchor="middle" font-size="12.5" fill="#44545c">6 blocks</text>
+<ellipse cx="600" cy="235" rx="92.625" ry="31.0" fill="#fbdcd4" stroke="#10171b" stroke-width="1.5"/>
+<text x="600" y="232" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Attention CNN</text>
+<text x="600" y="250" text-anchor="middle" font-size="12.5" fill="#44545c">squeeze-and-excitation</text>
+<ellipse cx="600" cy="335" rx="87.375" ry="31.0" fill="#fbdcd4" stroke="#10171b" stroke-width="1.5"/>
+<text x="600" y="332" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">1D residual CNN</text>
+<text x="600" y="350" text-anchor="middle" font-size="12.5" fill="#44545c">time-domain ablation</text>
+<ellipse cx="600" cy="430" rx="100.52875" ry="31.0" fill="#fbdcd4" stroke="#10171b" stroke-width="1.5"/>
+<text x="600" y="427" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Masked autoencoder</text>
+<text x="600" y="445" text-anchor="middle" font-size="12.5" fill="#44545c">archived</text>
+<rect x="801.0" y="208.0" width="138.0" height="54" rx="9" fill="#ffffff" stroke="#10171b" stroke-width="1.5"/>
+<text x="870" y="232" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">24-bit header</text>
+<text x="870" y="250" text-anchor="middle" font-size="12.5" fill="#44545c">one sigmoid per bit</text>
+<rect x="782.5" y="353.0" width="175.0" height="54" rx="9" fill="#cdecd9" stroke="#10171b" stroke-width="1.5"/>
+<text x="870" y="377" text-anchor="middle" font-size="15" font-weight="650" fill="#10171b">Metrics</text>
+<text x="870" y="395" text-anchor="middle" font-size="12.5" fill="#44545c">bit accuracy, exact match</text>
+<text x="30" y="526" font-size="13.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="16.5" font-weight="600" fill="#10171b">24</tspan><tspan dx="7" fill="#5b6b73">header bits per packet</tspan></text>
+<text x="219" y="526" font-size="13.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="16.5" font-weight="600" fill="#10171b">79,247</tspan><tspan dx="7" fill="#5b6b73">packets</tspan></text>
+<text x="360" y="526" font-size="13.5"><tspan font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="16.5" font-weight="600" fill="#10171b">5 MHz</tspan><tspan dx="7" fill="#5b6b73">capture bandwidth</tspan></text>
+<text x="878" y="526" font-size="12.5" fill="#5b6b73">what people see</text>
+<rect x="847.5" y="515.0" width="24" height="13" rx="9" fill="#cdecd9" stroke="#10171b" stroke-width="1.2"/>
+<text x="766" y="526" font-size="12.5" fill="#5b6b73">stored data</text>
+<path d="M735.625 517.1666666666666V525.8333333333334A12.0 2.1666666666666665 0 0 0 759.625 525.8333333333334V517.1666666666666" fill="#ffffff" stroke="#10171b" stroke-width="1.2"/><ellipse cx="747.625" cy="517.1666666666666" rx="12.0" ry="2.1666666666666665" fill="#ffffff" stroke="#10171b" stroke-width="1.2"/>
+<text x="632" y="526" font-size="12.5" fill="#5b6b73">a model inside</text>
+<ellipse cx="614.5" cy="521.5" rx="12.0" ry="6.5" fill="#fbdcd4" stroke="#10171b" stroke-width="1.2"/>
+</svg>
